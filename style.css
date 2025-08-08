@@ -88,12 +88,12 @@ body {
 
 .website-link {
     font-size: 1.1rem;
-    color: #5d4037;
+    color: #3A5071;
     background: #fff3e0;
     padding: 10px 20px;
     border-radius: 25px;
     display: inline-block;
-    border: 2px solid #ffcc02;
+    border: 2px solid white;
     font-weight: bold;
 }
 
