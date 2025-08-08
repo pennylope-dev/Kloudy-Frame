@@ -1,4 +1,22 @@
 html {
   height: 100%;
-  width: 100%;
-}
+  width: 
+  body {
+    background-color: lightblue;
+  }
+
+  h1 {
+    color: white;
+    text-align: center;
+  }
+
+  p {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+  }
+  <div class="center">
+    <p>This text is centered.</p>
+  </div>
+
+  </body>
+  </html>
