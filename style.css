@@ -82,7 +82,7 @@ body {
 
 .announcement h2 {
     font-size: 2rem;
-    color: #d84315;
+    color: #2A384B;
     margin-bottom: 1rem;
 }
 
@@ -104,7 +104,7 @@ body {
 .menu-section h2 {
     text-align: center;
     font-size: 2.2rem;
-    color: #8d6e63;
+    color: #2A384B;
     margin-bottom: 2rem;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
 }
@@ -130,7 +130,7 @@ body {
 }
 
 .menu-item h3 {
-    color: #bf360c;
+    color: #2A384B;
     margin-bottom: 0.5rem;
     font-size: 1.3rem;
 }
