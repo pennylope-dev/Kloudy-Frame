@@ -1,22 +1,29 @@
+
 html {
   height: 100%;
-  width: 
-  body {
-    background-color: lightblue;
-  }
+  width: 100%;
+}
 
-  h1 {
-    color: white;
-    text-align: center;
-  }
+body {
+  background-color: lightblue;
+  margin: 0;
+  padding: 0;
+}
 
-  p {
-    font-family: Arial, sans-serif;
-    font-size: 20px;
-  }
-  <div class="center">
-    <p>This text is centered.</p>
-  </div>
+h1 {
+  color: white;
+  text-align: center;
+}
 
-  </body>
-  </html>
+p {
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.center {
+  text-align: center;
+}
+
+.center p {
+  margin: 0 auto;
+}
