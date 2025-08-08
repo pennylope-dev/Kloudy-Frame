@@ -27,7 +27,7 @@ body {
 }
 
 .logo {
-    width: 120px;
+    width: 300px;
     height: auto;
     margin: 0 auto 1rem;
     border-radius: 10px;
@@ -163,6 +163,10 @@ body {
 @media (max-width: 768px) {
     .bakery-name {
         font-size: 2rem;
+    }
+    
+    .logo {
+        width: 200px;
     }
     
     .menu-grid {
