@@ -27,3 +27,14 @@ p {
 .center p {
   margin: 0 auto;
 }
+
+.buttons-container {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px 0;
+}
+
+.buttons-image {
+  max-width: 100%;
+  height: auto;
+}
